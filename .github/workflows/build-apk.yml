@@ -21,7 +21,12 @@ jobs:
         run: chmod +x gradlew
 
       - name: Build Debug APK
-        run: ./gradlew :tool:assembleDebug
+        env:
+          GITHUB_ACTOR: ${{ github.actor }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GPR_USER: ${{ github.actor }}
+          GPR_KEY: ${{ secrets.GITHUB_TOKEN }}
+        run: ./gradlew :tool:assembleDebug -Pgpr.user=$GPR_USER -Pgpr.key=$GPR_KEY
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
