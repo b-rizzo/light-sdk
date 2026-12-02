@@ -19,7 +19,7 @@ dependencyResolutionManagement {
 
 rootProject.name = "light-sdk"
 
-includeBuild("plugin")
+// includeBuild("plugin")
 include(":lint-rules")
 include(":sdk:shared")
 include(":sdk:ui")
