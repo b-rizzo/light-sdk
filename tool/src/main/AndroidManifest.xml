@@ -10,7 +10,7 @@
         android:label="Light Messages"
         android:theme="@android:style/Theme.Material.NoActionBar">
         <activity
-            android:name="YOUR_PACKAGE_NAME.HomeScreen"
+            android:name="com.thelightphone.sample.HomeScreen"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
