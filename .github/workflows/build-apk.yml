@@ -26,7 +26,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GPR_USER: ${{ github.actor }}
           GPR_KEY: ${{ secrets.GITHUB_TOKEN }}
-        run: ./gradlew :tool:assembleDebug -Pgpr.user=$GPR_USER -Pgpr.key=$GPR_KEY
+        run: ./gradlew :tool:assembleDebug -DlightSdk.toolOnly=true
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
